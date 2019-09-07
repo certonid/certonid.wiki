@@ -6,6 +6,12 @@ Next step to download "serverless.linux.amd64" from [releases page](https://gith
 ssh-keygen -C CA -f ca
 ```
 
+Now you can upload public key `ca.pub` to your servers and configure openssh:
+
+```bash
+TrustedUserCAKeys /etc/ssh/ca.pub
+```
+
 You need create config file `certonid.yml`. Example and configuration explanation you can find on [this page](https://github.com/le0pard/certonid/wiki/Serverless-config).
 
 Next you need encrypt passphrase (and optional SSH CA key) by `symmetric` (this method need `CERTONID_SYMMETRIC_KEY` environment variable with 32 byte random key, `certonid randstr` can generate it) or `aws_kms` method. For this purpose certonid CLI have commands `certonid encrfile` (encrypt file) and `certonid encrstr` (encrypt text). Put encrypted content for passphrase in `ca.passphrase.content` config.
