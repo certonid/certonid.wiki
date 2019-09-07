@@ -2,4 +2,7 @@ Certonid is a Serverless SSH Certificate Authority.
 
 Read for more info:
 
-* [Getting Started](https://github.com/le0pard/certonid/wiki/Getting-started)
+* [[Getting Started|Getting-Started]]
+* [[Certonid CLI Config|Certonid-CLI-Config]]
+* [[Serverless Config|Serverless-Config]]
+* [[SSH Usage|SSH-Usage]]
