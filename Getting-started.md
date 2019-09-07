@@ -17,7 +17,7 @@ $ chmod 777 ca.enc # encrypted SSH CA key
 $ zip function.zip serverless ca.enc certonid.yml
 ```
 
-After this you need upload this function to AWS lambda. For `symmetric` encryption you need set the same `CERTONID_SYMMETRIC_KEY` environment variable in AWS lambda, which was used for encryption. For `aws_kms` encryption AWS lambda function should have access to AWS KMS key decription. AMI role example:
+After this you need upload this function to AWS lambda. AWS Lambda Runtime - Go 1.x. AWS Lambda Handler should be name of a certonid serverless component name (in example "serverless"). For `symmetric` encryption you need set the same `CERTONID_SYMMETRIC_KEY` environment variable in AWS lambda, which was used for encryption. For `aws_kms` encryption AWS lambda function should have access to AWS KMS key decrypt functionality. AMI role example:
 
 ```json
 {
