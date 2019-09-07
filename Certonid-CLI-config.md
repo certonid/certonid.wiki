@@ -6,7 +6,7 @@ Example:
 cache_path: ~/.projects_certs
 
 certificates:
-  example.com:
+  examplecom:
     public_key_path: ~/.ssh/id_ed25519.pub
     username: leopard
     runner: aws
@@ -15,7 +15,7 @@ certificates:
       profile: aws-profile
       region: us-east-1
       function_name: CertonidFunction
-  second.com:
+  secondcom:
     public_key_path: ~/.ssh/id_rsa.pub
     username: leopard
     runner: aws
