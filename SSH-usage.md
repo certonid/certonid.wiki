@@ -9,7 +9,6 @@ Match Host example.com exec "certonid gencert examplecom"
     IdentityFile  ~/.ssh/id_ed25519
     CertificateFile ~/.projects_certs/examplecom-cert.pub
     IdentitiesOnly yes
-    # ForwardAgent yes
     PasswordAuthentication no
 ```
 
