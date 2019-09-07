@@ -51,4 +51,4 @@ After this you need upload this function to AWS lambda. AWS Lambda Runtime - Go 
 }
 ```
 
-After this you need setup certonid CLI to call this AWS Lambda function.
+After this you need setup [certonid CLI](https://github.com/le0pard/certonid/wiki/Certonid-CLI-config) to call this AWS Lambda function.
