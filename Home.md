@@ -1,4 +1,5 @@
-Welcome to the certonid wiki!
+Certonid is a Serverless SSH Certificate Authority.
 
-Pages:
-* [Getting started](https://github.com/le0pard/certonid/wiki/Getting-started)
+Read for more info:
+
+* [Getting Started](https://github.com/le0pard/certonid/wiki/Getting-started)
