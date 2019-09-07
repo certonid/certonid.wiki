@@ -18,7 +18,7 @@ After this you can just use:
 ssh example.com
 ```
 
-Certonid will check is certificate still valid. If not - it will sign new certificate before connect to server.
+Certonid will check if certificate still valid. If not - it will sign new certificate before connect to server.
 
 ## Usage with ssh agent
 
