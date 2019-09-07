@@ -1,4 +1,4 @@
-Serverless config use to provide information for serverless component, like where to find SSH CA key, is this key encrypted or not, settings for signed certificates. Default config should be located in this same folder as serverless component with filename `certonid.yml`. You can override search config location by `CERTONID_CONFIG` environment variable.
+Serverless config use to provide information for serverless component, like where to find SSH CA key, is this key encrypted or not, settings for certificate sign. Default config should be located in this same folder as serverless component with filename `certonid.yml`. You can override search config location by `CERTONID_CONFIG` environment variable.
 
 Example:
 
