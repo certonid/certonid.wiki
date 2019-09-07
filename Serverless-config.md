@@ -49,7 +49,12 @@ logging:
 
 Configuration params:
 
-| Key        | Default                          | Variants            | Description                                                                                        |
-|------------|----------------------------------|---------------------|----------------------------------------------------------------------------------------------------|
-| ca.storage | file                             | file, aws_s3 (soon) | Describe what storage used to store SSH CA key                                                     |
-| ca.path    | It is required, no default value |                     | Describe what SSH CA key path location (for "ca.storage=file" this will be filepath on filesystem) |
+| Key                      | Default                          | Variants            | Description                                                                          |
+|--------------------------|----------------------------------|---------------------|--------------------------------------------------------------------------------------|
+| ca.storage               | file                             | file, aws_s3 (soon) | Storage used to store SSH CA key                                                     |
+| ca.path                  | It is required, no default value |                     | SSH CA key path location (for "ca.storage=file" this will be filepath on filesystem) |
+| ca.encrypted.encryption  | No default value                 | symmetric, aws_kms  | SSH CA key encrypted by provided method (using symmetric, AWS KMS key, etc)          |
+| ca.encrypted.region      | No default value                 |                     | AWS KMS region (for "ca.encrypted.encryption=aws_kms")                               |
+| ca.passphrase.encryption | symmetric                        | symmetric, aws_kms  | Method used for SSH CA key passphrase encryption                                     |
+| ca.passphrase.content    | It is required, no default value |                     | Encrypted passphrase content                                                         |
+| ca.passphrase.region     | No default value                 |                     | AWS KMS region (for "ca.passphrase.encryption=aws_kms")                              |
