@@ -37,7 +37,7 @@ ssh-add -l
 Next you can just use ssh client with ssh agent:
 
 ```bash
-sss ubuntu@example.com
+ssh ubuntu@example.com
 ```
 
 Or add config for this:
