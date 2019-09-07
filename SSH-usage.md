@@ -22,7 +22,7 @@ Certonid will check if certificate still valid. If not - it will sign new certif
 
 ## Usage with ssh agent
 
-You need add cert to ssh agent. To do this, certonid need to know location of your private, because certificate is not usable without it:
+You need add cert to ssh agent. To do this, certonid need to know location of your private key, because certificate is not usable without it:
 
 ```bash
 certonid gencert examplecom --add-to-ssh-agent ~/.ssh/id_ed25519
