@@ -14,7 +14,27 @@ TrustedUserCAKeys /etc/ssh/ca.pub
 
 You need create config file `certonid.yml`. Example and configuration explanation you can find on [this page](https://github.com/le0pard/certonid/wiki/Serverless-config).
 
-Next you need encrypt passphrase (and optional SSH CA key) by `symmetric` (this method need `CERTONID_SYMMETRIC_KEY` environment variable with 32 byte random key, `certonid randstr` can generate it) or `aws_kms` method. For this purpose certonid CLI have commands `certonid encrfile` (encrypt file) and `certonid encrstr` (encrypt text). Put encrypted content for passphrase in `ca.passphrase.content` config.
+Next you need encrypt passphrase (and optional SSH CA key) by `symmetric` (this method need `CERTONID_SYMMETRIC_KEY` environment variable with 32 byte random key, `certonid randstr` can generate it) or `aws_kms` method. For this purpose certonid CLI have commands `certonid encrfile` (encrypt file) and `certonid encrstr` (encrypt text). 
+
+Passphrase encryption example:
+
+```
+$ certonid randstr
+$ CERTONID_SYMMETRIC_KEY="<random_string>" certonid encrypttext <ca_passphrase>
+# or
+$ certonid encrypttext -t aws_kms --aws-kms-key-id <aws-kms-key-id> --aws-kms-profile <aws-profile> <ca_passphrase>
+```
+
+Put encrypted content for passphrase in `ca.passphrase.content` config.
+
+Optional SSH CA key encryption:
+
+```
+$ certonid randstr
+$ CERTONID_SYMMETRIC_KEY="<random_string>" certonid encrfile ca
+# or
+$ certonid encrfile -t aws_kms --aws-kms-key-id <aws-kms-key-id> --aws-kms-profile <aws-profile> ca
+```
 
 Now we need pack our files in zip archive:
 
