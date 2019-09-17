@@ -76,7 +76,9 @@ After this AWS lambda function will stop to accept requests, until sign request 
     },
     {
       "Sid": "AllowKMSEncryptIfMFAPresent",
-      "Action": "kms:Encrypt",
+      "Action": [
+        "kms:Encrypt"
+      ],
       "Effect": "Allow",
       "Resource": [
         "arn:aws:<kms-key-for-kmsauth-id>"
