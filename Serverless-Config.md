@@ -14,6 +14,12 @@ ca:
     region: us-east-1
     content: AQICAHhBwiHijA5XW9EyanTVga4XbbwEVCmBLSUiWIxrCrxrUwGGt8JapxlfiJljay3FycLOAAAAZjBkBgkqhkiG9w0BBwagVzBVAgEAMFAGCSqGSIb3DQEHATAeBglghkgBZQMEAS4wEQQMtZxOyGi2foFM+y9SAgEQgCOY1N4sMr5RIiyQ4/8yloRIAi6vWaK3n/jEdgPfn3bdJjrkNQ==
 
+kmsauth:
+  key_id: ''
+  service_id: ''
+  region: us-east-1
+  max_valid_until: 24h
+
 certificates:
   user:
     max_valid_until: 2h
@@ -66,4 +72,8 @@ Configuration params:
 | certificates.host.additional_principals | No default value                                                                                   |                                                                            | Additional host certificate principals (allowed ssh login users)                     |
 | certificates.host.critical_options      | No default value                                                                                   |                                                                            | Host certificate critical options (like "force-command", "source-address")           |
 | certificates.host.extensions            | permit-X11-forwarding, permit-agent-forwarding, permit-port-forwarding, permit-pty, permit-user-rc |                                                                            | Host certificate extensions                                                          |
+| kmsauth.key_id                          | No default value                                                                                   |                                                                            | AWS KMS key ID for KMS Auth check                                                    |
+| kmsauth.service_id                      | No default value                                                                                   |                                                                            | KMS Auth service ID for encryption context                                           |
+| kmsauth.region                          | No default value                                                                                   |                                                                            | AWS KMS region                                                                       |
+| kmsauth.max_valid_until                 | No default value                                                                                   | valid [golang duration format](https://golang.org/pkg/time/#ParseDuration) | Max possible TTL for requested KMS auth token                                        |
 | logging.level                           | info                                                                                               | panic, fatal, error, warning, info, debug, trace                           | Logging level for serverless component                                               |
