@@ -8,7 +8,6 @@ Match Host example.com exec "certonid gencert examplecom"
     User ubuntu
     IdentityFile  ~/.ssh/id_ed25519
     CertificateFile ~/.projects_certs/examplecom-cert.pub
-    IdentitiesOnly yes
     PasswordAuthentication no
 ```
 
