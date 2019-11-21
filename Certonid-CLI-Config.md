@@ -15,6 +15,11 @@ certificates:
       profile: aws-profile
       region: us-east-1
       function_name: CertonidFunction
+    failover:
+    - region: eu-central-1
+    - region: eu-west-2
+      function_name: BackupCertonidFunction
+    
   secondcom:
     public_key_path: ~/.ssh/id_rsa.pub
     username: leopard
