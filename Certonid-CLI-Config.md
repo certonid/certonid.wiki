@@ -27,8 +27,6 @@ certificates:
       kmsauth:
         key_id: arn:aws:kms:key-id
         service_id: some-service
-        profile: example
-        region: us-east-1
         valid_until: 24h
 ```
 
