@@ -3,7 +3,7 @@ Certonid CLI config use to provide information how to communicate with serverles
 Example:
 
 ```yml
-cache_path: ~/.projects_certs
+cache_path: ~/.certonid_cache
 
 certificates:
   examplecom:
