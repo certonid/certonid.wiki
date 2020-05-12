@@ -20,9 +20,9 @@ Passphrase encryption example:
 
 ```
 $ certonid randstr
-$ CERTONID_SYMMETRIC_KEY="<random_string>" certonid encrypttext <ca_passphrase>
+$ CERTONID_SYMMETRIC_KEY="<random_string>" certonid encrstr <ca_passphrase>
 # or
-$ certonid encrypttext -t aws_kms --aws-kms-key-id <aws-kms-key-id> --aws-kms-profile <aws-profile> <ca_passphrase>
+$ certonid encrstr -t aws_kms --aws-kms-key-id <aws-kms-key-id> --aws-kms-profile <aws-profile> <ca_passphrase>
 ```
 
 Put encrypted content for passphrase in `ca.passphrase.content` config.
