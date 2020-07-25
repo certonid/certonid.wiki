@@ -35,6 +35,26 @@ certificates:
         valid_until: 24h
 ```
 
+Configure Certonid CLI. To trigger AWS Lambda function, AWS Identity and Access Management (IAM) is used. You should create an IAM account for each user that needs to access servers via SSH. Here example for AWS users role:
+
+```
+{
+    "Version": "2012-10-17",
+    "Statement": [
+        {
+            "Sid": "",
+            "Effect": "Allow",
+            "Action": [
+                "lambda:InvokeFunction"
+            ],
+            "Resource": [
+                "arn:aws:lambda:<your_aws_labda_function>"
+            ]
+        }
+    ]
+}
+```
+
 ## Configuration
 
 | Key                                              | Default                                               | Variants                                                                   | Description                                                                                            |
