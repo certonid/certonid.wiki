@@ -47,7 +47,7 @@ certificates:
       - "permit-pty"
       - "permit-user-rc"
 
-logging:
+logger:
   level: info
   format: text
 ```
@@ -78,5 +78,5 @@ Configuration params:
 | kmsauth.service_id                      | No default value                                                                                   |                                                                            | KMS Auth service ID for encryption context                                           |
 | kmsauth.region                          | No default value                                                                                   |                                                                            | AWS KMS region                                                                       |
 | kmsauth.max_valid_until                 | No default value                                                                                   | valid [golang duration format](https://golang.org/pkg/time/#ParseDuration) | Max possible TTL for requested KMS auth token                                        |
-| logging.level                           | info                                                                                               | panic, fatal, error, warning, info, debug, trace                           | Logging level for serverless component                                               |
-| logging.format                          | text                                                                                               | json, text                                                                 | Logs format. Awailable "json" or "text"                                              |
+| logger.level                           | info                                                                                               | panic, fatal, error, warning, info, debug, trace                           | Logging level for serverless component                                               |
+| logger.format                          | text                                                                                               | json, text                                                                 | Logs format. Awailable "json" or "text"                                              |
