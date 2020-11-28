@@ -33,6 +33,10 @@ certificates:
         key_id: arn:aws:kms:key-id
         service_id: some-service
         valid_until: 24h
+
+logging:
+  level: info
+  format: text
 ```
 
 Configure Certonid CLI. To trigger AWS Lambda function, AWS Identity and Access Management (IAM) is used. You should create an IAM account for each user that needs to access servers via SSH. Here example for AWS users role:
@@ -59,7 +63,7 @@ Configure Certonid CLI. To trigger AWS Lambda function, AWS Identity and Access 
 
 | Key                                              | Default                                               | Variants                                                                   | Description                                                                                            |
 |--------------------------------------------------|-------------------------------------------------------|----------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------|
-| cache_path                                       | "~/.certonid_cache"                                      |                                                                            | Storage location for certificates, if not provided "certificates.<cert_name>.certificate_path"         |
+| cache_path                                       | "~/.certonid_cache"                                   |                                                                            | Storage location for certificates, if not provided "certificates.<cert_name>.certificate_path"         |
 | certificates.<cert_name>.public_key_path         | It is required, no default value                      |                                                                            | Public key location, which used for certificate sign                                                   |
 | certificates.<cert_name>.username                | It is required for user certificate, no default value |                                                                            | Username for user certificate sign                                                                     |
 | certificates.<cert_name>.hostnames               | It is required for host certificate, no default value |                                                                            | Hostnames used for host certificate sign (comma separated)                                             |
@@ -71,4 +75,5 @@ Configure Certonid CLI. To trigger AWS Lambda function, AWS Identity and Access 
 | certificates.<cert_name>.aws.kmsauth.key_id      | No default value                                      |                                                                            | AWS KMS key ID for KMS Auth check (if "certificates.<cert_name>.runner=aws")                           |
 | certificates.<cert_name>.aws.kmsauth.service_id  | No default value                                      |                                                                            | KMS Auth service ID for encryption context (if "certificates.<cert_name>.runner=aws")                  |
 | certificates.<cert_name>.aws.kmsauth.valid_until | No default value                                      |                                                                            | KMS Auth TTL time for auth (if "certificates.<cert_name>.runner=aws")                                  |
-
+| logging.level                                    | info                                                  | panic, fatal, error, warning, info, debug, trace                           | Logging level for serverless component                                                                 |
+| logging.format                                   | text                                                  | json, text                                                                 | Logs format. Awailable "json" or "text"                                                                |
