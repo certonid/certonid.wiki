@@ -49,6 +49,7 @@ certificates:
 
 logging:
   level: info
+  format: text
 ```
 
 ## Configuration
@@ -78,3 +79,4 @@ Configuration params:
 | kmsauth.region                          | No default value                                                                                   |                                                                            | AWS KMS region                                                                       |
 | kmsauth.max_valid_until                 | No default value                                                                                   | valid [golang duration format](https://golang.org/pkg/time/#ParseDuration) | Max possible TTL for requested KMS auth token                                        |
 | logging.level                           | info                                                                                               | panic, fatal, error, warning, info, debug, trace                           | Logging level for serverless component                                               |
+| logging.format                          | text                                                                                               | json, text                                                                 | Logs format. Awailable "json" or "text"                                              |
