@@ -34,7 +34,7 @@ certificates:
         service_id: some-service
         valid_until: 24h
 
-logging:
+logger:
   level: info
   format: text
 ```
@@ -75,5 +75,5 @@ Configure Certonid CLI. To trigger AWS Lambda function, AWS Identity and Access 
 | certificates.<cert_name>.aws.kmsauth.key_id      | No default value                                      |                                                                            | AWS KMS key ID for KMS Auth check (if "certificates.<cert_name>.runner=aws")                           |
 | certificates.<cert_name>.aws.kmsauth.service_id  | No default value                                      |                                                                            | KMS Auth service ID for encryption context (if "certificates.<cert_name>.runner=aws")                  |
 | certificates.<cert_name>.aws.kmsauth.valid_until | No default value                                      |                                                                            | KMS Auth TTL time for auth (if "certificates.<cert_name>.runner=aws")                                  |
-| logging.level                                    | info                                                  | panic, fatal, error, warning, info, debug, trace                           | Logging level for serverless component                                                                 |
-| logging.format                                   | text                                                  | json, text                                                                 | Logs format. Awailable "json" or "text"                                                                |
+| logger.level                                    | info                                                  | panic, fatal, error, warning, info, debug, trace                           | Logging level for serverless component                                                                 |
+| logger.format                                   | text                                                  | json, text                                                                 | Logs format. Awailable "json" or "text"                                                                |
