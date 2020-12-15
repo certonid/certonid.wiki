@@ -1,3 +1,6 @@
+> You can use [certonid aws terraform module](https://registry.terraform.io/modules/certonid/certonid/aws/latest) to automate setup on AWS Lambda (with several regions), IAM groups and accesses
+
+
 First you need download and put "certonid" binary in you `$PATH` from [releases page](https://github.com/le0pard/certonid/releases).
 
 Next step to download "serverless.linux.amd64" from [releases page](https://github.com/le0pard/certonid/releases). After this you need generate SSH CA key (**IMPORTANT!** Key should contain passphrase. Certonid not support keys without passphrase):
