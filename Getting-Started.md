@@ -42,7 +42,7 @@ $ certonid encrfile -t aws_kms --aws-kms-key-id <aws-kms-key-id> --aws-kms-profi
 Now we need pack our files in zip archive:
 
 ```bash
-$ mv serverless.linux.amd64 serverless
+$ mv serverless.linux.amd64 serverless # use arm64 binary for graviton chips
 $ chmod 777 serverless ca.enc # encrypted SSH CA key
 $ zip function.zip serverless ca.enc certonid.yml
 ```
